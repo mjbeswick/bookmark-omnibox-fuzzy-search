@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "rootDir": "src",
+    "outDir": ".test-dist",
+    "types": [],
+    "lib": ["ES2021"]
+  },
+  "include": ["src/search.ts"]
+}

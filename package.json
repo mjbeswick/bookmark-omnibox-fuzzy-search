@@ -1,0 +1,19 @@
+{
+  "name": "bookmark-omnibox-fuzzy-search",
+  "version": "1.0.0",
+  "description": "Chrome extension that adds fuzzy bookmark search to the omnibox.",
+  "main": "dist/background.js",
+  "scripts": {
+    "build": "esbuild src/background.ts --bundle --outdir=dist --format=iife --target=es2020",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "rm -rf .test-dist && tsc -p tsconfig.test.json && node --test test/**/*.test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/chrome": "^0.1.40",
+    "esbuild": "^0.28.0",
+    "typescript": "^6.0.3"
+  }
+}
